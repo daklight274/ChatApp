@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src/ChatApp.API/ChatApp.API.csproj" />
+  <Project Path="src/ChatApp.Application/ChatApp.Application.csproj" />
+  <Project Path="src/ChatApp.Domain/ChatApp.Domain.csproj" />
+  <Project Path="src/ChatApp.Infrastructure/ChatApp.Infrastructure.csproj" />
+</Solution>
